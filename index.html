@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aesthetic Spaces | Curated Home Decor</title>
+    <style>
+        /* Editorial & Neutral Aesthetic Styling */
+        :root {
+            --bg-color: #fcfbfa;
+            --text-color: #2c2a29;
+            --accent-color: #8c7a6b;
+            --card-bg: #ffffff;
+            --border-color: #e8e5e2;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Header / Hero Section */
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            color: var(--accent-color);
+            font-style: italic;
+            font-size: 1.1rem;
+        }
+
+        /* Main Product Grid */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        /* Product Cards */
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        /* Placeholder for Product Images */
+        .product-image {
+            width: 100%;
+            height: 350px;
+            background-color: #f0edea;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-color);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .card-content {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .card-title {
+            font-size: 1.2rem;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+
+        .card-description {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 20px;
+            height: 45px;
+            overflow: hidden;
+        }
+
+        /* Affiliate Button */
+        .btn {
+            display: inline-block;
+            background-color: var(--text-color);
+            color: #ffffff;
+            padding: 12px 24px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            border-radius: 2px;
+            transition: background-color 0.3s ease;
+            width: 100%;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-color);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+            font-size: 0.85rem;
+            color: #888;
+            border-top: 1px solid var(--border-color);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Aesthetic Spaces</h1>
+        <p>Carefully curated pieces for the minimalist home</p>
+    </header>
+
+    <div class="container">
+        <div class="grid">
+            
+            <!-- Product 1 -->
+            <div class="card">
+                <div class="product-image">Minimalist Ceramic Vase</div>
+                <div class="card-content">
+                    <h2 class="card-title">Nordic Ceramic Vase Set</h2>
+                    <p class="card-description">Perfect for pampas grass and adding a warm neutral texture to your living room setup.</p>
+                    <!-- Apna Amazon ya affiliate link href="..." ke andar dalein -->
+                    <a href="YOUR_AFFILIATE_LINK_HERE" target="_blank" class="btn">Shop On Amazon</a>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="card">
+                <div class="product-image">Pleated Table Lamp</div>
+                <div class="card-content">
+                    <h2 class="card-title">Vintage Pleated Lamp</h2>
+                    <p class="card-description">Soft, warm lighting that completely transforms your nightstand aesthetic.</p>
+                    <a href="YOUR_AFFILIATE_LINK_HERE" target="_blank" class="btn">Shop On Amazon</a>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="card">
+                <div class="product-image">Boucle Accent Chair</div>
+                <div class="card-content">
+                    <h2 class="card-title">Cozy Bouclé Accent Chair</h2>
+                    <p class="card-description">The ultimate statement piece for a modern, cozy reading corner.</p>
+                    <a href="YOUR_AFFILIATE_LINK_HERE" target="_blank" class="btn">Shop On Amazon</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Aesthetic Spaces. All inspired designs. As an Amazon Associate we earn from qualifying purchases.</p>
+    </footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aesthetic Spaces | Curated Home Decor</title>
+    <style>
+        :root {
+            --bg-color: #fcfbfa;
+            --text-color: #2c2a29;
+            --accent-color: #8c7a6b;
+            --card-bg: #ffffff;
+            --border-color: #e8e5e2;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            color: var(--accent-color);
+            font-style: italic;
+            font-size: 1.1rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Responsive Grid Setup */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            background-color: #f0edea;
+        }
+
+        .card-content {
+            padding: 20px;
+            text-align: center;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card-title {
+            font-size: 1.1rem;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+
+        .card-description {
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 20px;
+            height: 45px;
+            overflow: hidden;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--text-color);
+            color: #ffffff;
+            padding: 12px 24px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            border-radius: 2px;
+            transition: background-color 0.3s ease;
+            width: 100%;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-color);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+            font-size: 0.85rem;
+            color: #888;
+            border-top: 1px solid var(--border-color);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Aesthetic Spaces</h1>
+        <p>Carefully curated pieces for the minimalist home</p>
+    </header>
+
+    <div class="container">
+        <!-- JavaScript is khali jagah mein unlimited cards khud banaye ga -->
+        <div class="grid" id="product-grid"></div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Aesthetic Spaces. As an Amazon Associate we earn from qualifying purchases.</p>
+    </footer>
+
+    <script>
+        // ==========================================
+        // YAHAN AAP JITNI CHAHEIN PRODUCTS ADD KAREIN
+        // ==========================================
+        const products = [
+            {
+                title: "Nordic Ceramic Vase Set",
+                description: "Perfect for pampas grass and adding a warm neutral texture.",
+                image: "https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?w=500", // Image ka link
+                link: "YOUR_AFFILIATE_LINK_HERE" // Affiliate Link
+            },
+            {
+                title: "Vintage Pleated Table Lamp",
+                description: "Soft, warm lighting that completely transforms your nightstand aesthetic.",
+                image: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=500",
+                link: "YOUR_AFFILIATE_LINK_HERE"
+            },
+            {
+                title: "Cozy Bouclé Accent Chair",
+                description: "The ultimate statement piece for a modern, cozy reading corner.",
+                image: "https://images.unsplash.com/photo-1592078615290-033ee584e267?w=500",
+                link: "YOUR_AFFILIATE_LINK_HERE"
+            },
+            {
+                title: "Handwoven Rattan Basket",
+                description: "Elegant organization solution for blankets and living room clutter.",
+                image: "https://images.unsplash.com/photo-1531835551805-16d864c8d311?w=500",
+                link: "YOUR_AFFILIATE_LINK_HERE"
+            }
+            // Nayi product add karne ke liye bas upar wale block ki tarah comma (,) laga kar yahan niche naya block likh dein.
+        ];
+
+        // Code jo automatic sab products ko screen par show karega
+        const grid = document.getElementById('product-grid');
+        
+        products.forEach(product => {
+            const card = document.createElement('div');
+            card.className = 'card';
+            card.innerHTML = `
+                <img src="${product.image}" alt="${product.title}" class="product-image">
+                <div class="card-content">
+                    <div>
+                        <h2 class="card-title">${product.title}</h2>
+                        <p class="card-description">${product.description}</p>
+                    </div>
+                    <a href="${product.link}" target="_blank" class="btn">Shop On Amazon</a>
+                </div>
+            `;
+            grid.appendChild(card);
+        });
+    </script>
+
+</body>
+</html>
